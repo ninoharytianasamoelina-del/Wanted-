@@ -1,0 +1,6 @@
+{
+  "name": "NINÔ ALL-IN-ONE",
+  "description": "ALL-IN-ONE ANALYSIS PLATFORM — Analyse • Calcule • Prédit",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
